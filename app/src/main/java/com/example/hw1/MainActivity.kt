@@ -171,11 +171,11 @@ private fun OnboardingBottomSheet(
 ) {
     val images = remember {
         listOf(
-            R.drawable.onboarding_1,
-            R.drawable.onboarding_2,
-            R.drawable.onboarding_3,
-            R.drawable.onboarding_4,
-            R.drawable.onboarding_5
+            R.drawable.p1,
+            R.drawable.p2,
+            R.drawable.p3,
+            R.drawable.p4,
+            R.drawable.p5
         )
     }
 
@@ -319,3 +319,4 @@ private fun SortBottomSheet(
         }
     }
 }
+//
