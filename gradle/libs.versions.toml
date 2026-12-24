@@ -11,6 +11,8 @@ composeBom = "2026.02.01"
 x-compose-nav = "2.10.2"
 x-serialization = "1.7.3"
 kotlin-serialization = "2.3.20"
+datastore = "1.1.2"
+lifecycleViewmodelCompose = "2.9.0"
 
 # Coil
 coil = "3.2.0"
@@ -31,6 +33,7 @@ androidx-compose-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-
 androidx-compose-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
 androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
 compose-material-icons-extended = { group = "androidx.compose.material", name = "material-icons-extended" }
+androidx-compose-animation = {group = "androidx.compose.animation", name = "animation"}
 # Coil
 coil-core = { group = "io.coil-kt.coil3", name = "coil-compose", version.ref = "coil" }
 coil-network = { module = "io.coil-kt.coil3:coil-network-okhttp", version.ref = "coil" }

@@ -1,26 +1,17 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="notification_title_label">Заголовок уведомления</string>
-    <string name="notification_text_label">Текст уведомления</string>
-    <string name="non_cancellable">Non cancellable</string>
-    <string name="importance_label">Importance:</string>
-    <string name="importance_min">Min</string>
-    <string name="importance_default">Default</string>
-    <string name="importance_high">High</string>
-    <string name="send_notification">Отправить уведомление</string>
-    <string name="last_notification_id">ID последнего уведомления: %1$d</string>
-    <string name="active_notifications_management">Управление активными уведомлениями</string>
-    <string name="no_active_notification">Нет активного уведомления с id %1$d</string>
-    <string name="edit">Редактировать</string>
-    <string name="delete_all">Удалить все</string>
-    <string name="second_screen">Второй экран</string>
-    <string name="notification_permission_required">Для нормальной работы приложения нужно предоставить разрешение на показ уведомлений</string>
-    <string name="open_app_settings">Открыть настройки приложения</string>
-    <string name="coordinates_instruction">Для определения координат нажмите на кнопку</string>
-    <string name="location_permission_required">Для определения координат предоставьте разрешение на доступ к местоположению</string>
-    <string name="get_coordinates">Получить координаты</string>
-    <string name="back">Назад</string>
-    <string name="coordinates_unavailable">Не удалось определить координаты</string>
-    <string name="coordinates_format">Ширина: %1$f, Долгота: %2$f</string>
-    <string name="coordinates_unavailable_enable_location">Не удалось определить координаты. Включите геолокацию и попробуйте снова</string>
+    <string name="app_name">Anime Tracker</string>
+    <string name="screen_title_with_sort">Аниме (%1$s)</string>
+    <string name="cd_sort">Сортировка</string>
+    <string name="anime_date">Дата: %1$s</string>
+    <string name="anime_id_format">#%1$d</string>
+
+    <string name="sort_title">Сортировка</string>
+    <string name="sort_alphabetical">По алфавиту</string>
+    <string name="sort_id">По ID</string>
+    <string name="sort_date_desc">По дате (от новых к старым)</string>
+
+    <string name="onboarding_step_cd">Шаг онбординга %1$d</string>
+    <string name="onboarding_back">Назад</string>
+    <string name="onboarding_next">Вперёд</string>
+    <string name="onboarding_finish">Завершить</string>
 </resources>
